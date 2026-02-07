@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Venv
+venv/
+
+# IDEs
+.idea/
+.vscode/
+
+# Logs
+*.log
+*.tmp
+
+# Confidental
+.env
+
+# Data
+data/*.csv
